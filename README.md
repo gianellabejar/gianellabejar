@@ -1,14 +1,14 @@
 # Welcome! I’m **Gianella Bejar**  
 
-A second year UofT computer engineering student, an aspiring changemaker, and someone striving to leave a positive mark on the world—one project, one idea, and one community at a time.
+A fourth-year Electrical & Computer Engineering student at UofT (AI minor, Engineering Business certificate), a builder of AI agents, and someone striving to leave a positive mark on the world, one project, one idea, and one community at a time.
 
 ---
 
 ## 🎓 **About Me**
 I’m not just a student; I’m a:
 - **Builder:** Whether it’s crafting solutions for connected systems, creating intuitive tools for others, or tackling exciting tech challenges, I’m here to make things better.
-- **Leader:** As a class representative, I empower my peers with clarity and resources, championing a collaborative and supportive environment.
-- **Explorer:** Passionate about AI, IoT, and innovative tech, I believe in the power of engineering to shape a better future.
+- **Leader:** As Co-President of the Latin Engineers Student Association and a facilitator for an AI Alignment Fellowship, I’ve worked to build communities where people feel supported and empowered to grow.
+- **Explorer:** Passionate about AI agents, automation, and pairing strategy with design, I believe in the power of engineering to shape a better future.
 
 ---
 
@@ -22,9 +22,9 @@ Whether it’s helping classmates navigate the semester, designing solutions tha
 I’d love to collaborate or hear about your ideas:  
 - **📧 Email:** [g.bejaralvarez@mail.utoronto.ca]  
 - **🐙 GitHub Projects:** You’re already here!  
-- **🌐 Personal Site:** Coming soon (keep an eye out 👀).  
-
+- **🌐 Personal Site:** [gianella.bejar.ca](https://gianella.bejar.ca)
+- **💼 LinkedIn:** [linkedin.com/in/gianellabejar](https://www.linkedin.com/in/gianellabejar/)
 ---
 
 ### **Made with ❤️ by Gianella Bejar**  
-*"Because engineering isn’t just a career—it’s a way to shape the future, together."*
+*"Because engineering isn’t just a career. It’s a way to shape the future, together."*
